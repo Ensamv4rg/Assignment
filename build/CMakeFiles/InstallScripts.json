@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Ensamvarg/Desktop/Notes/Year 3/Data Structures/Assignment/build/cmake_install.cmake",
+		"C:/Users/Ensamvarg/Desktop/Notes/Year 3/Data Structures/Assignment/build/_deps/ftxui-build/cmake_install.cmake",
+		"C:/Users/Ensamvarg/Desktop/Notes/Year 3/Data Structures/Assignment/build/_deps/ftxui-build/examples/cmake_install.cmake",
+		"C:/Users/Ensamvarg/Desktop/Notes/Year 3/Data Structures/Assignment/build/_deps/ftxui-build/doc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
